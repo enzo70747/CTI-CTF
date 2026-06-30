@@ -1,0 +1,11 @@
+{
+  "name": "sentria-ctf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SENTRIA CTF — plataforma Capture-The-Flag para CTI (Supabase + Vercel)",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && npx --yes serve public"
+  },
+  "license": "MIT"
+}
